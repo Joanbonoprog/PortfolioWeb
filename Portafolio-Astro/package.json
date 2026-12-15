@@ -19,7 +19,7 @@
   "dependencies": {
     "@astrojs/check": "0.9.9",
     "@astrojs/sitemap": "3.7.3",
-    "@tailwindcss/vite": "4.1.17",
+    "@tailwindcss/vite": "4.3.3",
     "astro": "6.4.8",
     "tailwindcss": "4.1.17",
     "typescript": "6.0.3"
@@ -31,6 +31,6 @@
     "eslint-plugin-astro": "1.7.0",
     "playwright": "^1.52.0",
     "prettier": "3.8.4",
-    "typescript-eslint": "8.61.1"
+    "typescript-eslint": "8.72.0"
   }
 }
