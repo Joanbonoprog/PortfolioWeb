@@ -1,8 +1,8 @@
 [versions]
 androidx-lifecycle = "2.11.0-beta01"
-composeMultiplatform = "1.11.1"
+composeMultiplatform = "1.13.0-beta02"
 junit = "4.13.2"
-kotlin = "2.4.0"
+kotlin = "2.5.0"
 kotlin-wrappers = "2026.11.2"
 material3 = "1.13.0-beta02"
 

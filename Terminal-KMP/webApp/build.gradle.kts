@@ -10,12 +10,18 @@ kotlin {
     js {
         browser()
         binaries.executable()
+        nodejs {
+            version = "22.13.1"
+        }
     }
 
     @OptIn(ExperimentalWasmDsl::class)
     wasmJs {
         browser()
         binaries.executable()
+        nodejs {
+            version = "22.13.1"
+        }
     }
 
     sourceSets {
