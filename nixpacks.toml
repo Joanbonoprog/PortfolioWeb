@@ -1,6 +1,6 @@
 [phases.setup]
 nixPkgs = ["nodejs_22", "jdk17"]
-nixpkgsArchive = "nixos-24.05"
+nixpkgsArchive = "nixos-unstable"
 aptPkgs = ["libatomic1"]
 
 [phases.install]
